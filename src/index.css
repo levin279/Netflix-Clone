@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-netflix-red: #E50914;
+  --color-netflix-black: #141414;
+  --color-netflix-dark: #111;
+}
+
+@layer base {
+  body {
+    @apply bg-netflix-dark text-white m-0 p-0 font-sans overflow-x-hidden;
+  }
+}
+
+/* Custom Scrollbar for Rows */
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+.row__posters {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
